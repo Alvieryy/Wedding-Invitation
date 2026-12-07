@@ -4,6 +4,7 @@
     --wine-red: #722F37;
     --dark-burgundy: #3D000F;
     --champagne-gold: #D4AF37;
+    --antique-gold: #B8860B;
     --ivory: #FFFFF0;
     --soft-cream: #F8F1E7;
     --dusty-rose: #D8A7A7;
@@ -185,51 +186,74 @@ p {
 
 .hero-line {
     font-family: var(--font-heading);
-    font-size: 0.9rem;
+    font-size: 0.92rem;
+    font-weight: 600;
     letter-spacing: 2px;
-    color: var(--wine-red);
+    color: var(--dark-burgundy);
     text-transform: uppercase;
+    paint-order: stroke fill;
+    -webkit-text-stroke: 1px rgba(255, 250, 242, 0.95);
+    text-shadow: 0 0 2px rgba(255, 250, 242, 0.95);
 }
 
 .hero-names {
     font-family: var(--font-cursive);
-    font-size: 3.4rem;
+    font-size: 3.45rem;
     line-height: 1.05;
     color: var(--deep-maroon);
     margin: 20px 0;
+    paint-order: stroke fill;
+    -webkit-text-stroke: 1.5px rgba(255, 250, 242, 0.95);
+    text-shadow: 0 0 3px rgba(255, 250, 242, 0.95);
 }
 
 .hero-names span {
     font-size: 2rem;
-    color: var(--champagne-gold);
+    color: var(--antique-gold);
+    paint-order: stroke fill;
+    -webkit-text-stroke: 1px rgba(255, 250, 242, 0.95);
 }
 
 .hero-sub {
-    font-size: 0.78rem;
+    font-size: 0.8rem;
+    font-weight: 600;
     letter-spacing: 1.2px;
-    color: var(--wine-red);
+    line-height: 1.65;
+    color: var(--dark-burgundy);
     text-transform: uppercase;
     margin-bottom: 16px;
+    paint-order: stroke fill;
+    -webkit-text-stroke: 1px rgba(255, 250, 242, 0.95);
+    text-shadow: 0 0 2px rgba(255, 250, 242, 0.95);
 }
 
 .hero-date {
     font-family: var(--font-heading);
-    font-size: 1rem;
+    font-size: 1.02rem;
+    font-weight: 600;
     letter-spacing: 2px;
-    color: var(--deep-maroon);
+    color: var(--dark-burgundy);
     margin-bottom: 8px;
+    paint-order: stroke fill;
+    -webkit-text-stroke: 1px rgba(255, 250, 242, 0.95);
+    text-shadow: 0 0 2px rgba(255, 250, 242, 0.95);
 }
 
 .hero-date small {
-    font-size: 0.85rem;
-    color: var(--wine-red);
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--burgundy);
 }
 
 .hero-venue {
     font-family: var(--font-heading);
-    font-size: 0.95rem;
+    font-size: 0.98rem;
+    font-weight: 600;
     letter-spacing: 2.5px;
-    color: var(--deep-maroon);
+    color: var(--dark-burgundy);
+    paint-order: stroke fill;
+    -webkit-text-stroke: 1px rgba(255, 250, 242, 0.95);
+    text-shadow: 0 0 2px rgba(255, 250, 242, 0.95);
 }
 
 .hero-line, .hero-date, .hero-names, .hero-sub, .hero-venue {
@@ -263,6 +287,7 @@ body.invitation-opened .delay-3 {
     text-decoration: none;
     padding: 10px 18px;
     font-size: 0.75rem;
+    font-weight: 500;
     letter-spacing: 1.2px;
     margin-top: 8px;
     transition: all 0.3s;
@@ -309,10 +334,12 @@ section {
 
 .countdown-section .section-title {
     color: var(--champagne-gold);
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
 }
 
 .countdown-section .subtitle {
     color: var(--soft-cream);
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
 }
 
 .time-tba {
@@ -323,6 +350,7 @@ section {
     letter-spacing: 2px;
     margin-top: -10px;
     margin-bottom: 20px;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
 }
 
 .countdown-grid {
@@ -368,7 +396,7 @@ section {
 .venue-role {
     font-size: 0.72rem;
     letter-spacing: 3px;
-    color: var(--champagne-gold);
+    color: var(--antique-gold);
     font-weight: 600;
     margin-bottom: 6px;
     text-transform: uppercase;
@@ -385,6 +413,7 @@ section {
 .venue-address {
     color: var(--wine-red);
     font-size: 0.85rem;
+    font-weight: 500;
     margin-bottom: 10px;
 }
 
@@ -438,6 +467,7 @@ section {
     font-size: 0.65rem;
     letter-spacing: 1.8px;
     color: var(--wine-red);
+    font-weight: 500;
     text-transform: uppercase;
     margin-bottom: 8px;
 }
@@ -446,7 +476,7 @@ section {
     font-family: var(--font-heading);
     font-size: 0.76rem;
     font-weight: 600;
-    color: var(--burgundy);
+    color: var(--dark-burgundy);
     letter-spacing: 0.6px;
     line-height: 1.5;
     margin-bottom: 4px;
@@ -462,7 +492,7 @@ section {
     font-family: var(--font-heading);
     font-size: 0.78rem;
     font-weight: 600;
-    color: var(--burgundy);
+    color: var(--dark-burgundy);
     letter-spacing: 0.6px;
     line-height: 1.75;
     padding: 2px 0;
@@ -491,7 +521,7 @@ section {
 
 .detail-text {
     font-size: 0.85rem;
-    color: var(--burgundy);
+    color: var(--dark-burgundy);
     max-width: 340px;
     margin: 0 auto;
 }
